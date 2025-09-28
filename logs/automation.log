@@ -1,0 +1,17 @@
+23:16:17.774 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:16:17.786 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.microsoft.com/office/2017/10/relationships/person
+23:16:17.796 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:16:17.796 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:16:17.797 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:16:17.803 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.microsoft.com/office/2017/10/relationships/person
+23:16:17.868 [main] INFO  testCases.TC003_MP_LoginTDD - *****  Starting TC003_MP_LoginTDD  *****
+23:16:19.515 [main] INFO  testCases.TC003_MP_LoginTDD - Clicked on SignUp/Register link..
+23:16:21.621 [main] INFO  testCases.TC003_MP_LoginTDD - ..Clicked on SignIn link
+23:16:21.625 [main] INFO  testCases.TC003_MP_LoginTDD - ***clicking close button of pop up window on My Account page****
+23:16:21.969 [main] INFO  testCases.TC003_MP_LoginTDD - ** login successful and currently on my account page now ***
+23:16:22.032 [main] INFO  testCases.TC003_MP_LoginTDD - ....User is on my account page and My account page exists function executed.....
+23:16:22.986 [main] INFO  testCases.TC003_MP_LoginTDD - **** Finished TC003_LoginTDD *****
+23:16:23.028 [main] INFO  testCases.TC003_MP_LoginTDD - *****  Starting TC003_MP_LoginTDD  *****
+23:16:33.494 [main] INFO  testCases.TC003_MP_LoginTDD - *****  Starting TC003_MP_LoginTDD  *****
+23:16:43.869 [main] INFO  testCases.TC003_MP_LoginTDD - *****  Starting TC003_MP_LoginTDD  *****
+23:16:54.244 [main] INFO  testCases.TC003_MP_LoginTDD - *****  Starting TC003_MP_LoginTDD  *****
